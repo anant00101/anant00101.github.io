@@ -233,3 +233,37 @@ button{font:inherit}
 @media(max-width:760px){.container{width:min(100% - 32px,620px)}.site-header{height:68px}.nav-wrap{gap:12px}.menu-toggle{display:block;margin-left:auto}.theme-toggle{width:35px;height:35px}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;padding:16px 22px 22px;background:var(--bg-2);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{padding:11px 0;border-bottom:1px solid var(--line)}.nav-links a:after{display:none}.hero-section{padding:65px 0 35px;min-height:auto}.hero-grid{grid-template-columns:1fr;gap:18px}.hero-content{order:1}.hero-visual{order:0;min-height:330px}.portrait-frame{width:210px}.portrait-topline{font-size:7px}.portrait-caption strong{font-size:10px}.portrait-caption span{font-size:7px}.orbit-one{width:300px;height:170px}.orbit-two{width:345px;height:210px}.float-card-top{top:30px;right:5px}.float-card-bottom{bottom:30px;left:0}.hero-index{right:5px;bottom:3px}.hero h1{font-size:66px}.role-line{font-size:16px}.hero-bottom{margin-top:30px}.section{padding:68px 0}.section-heading{align-items:start;flex-direction:column;margin-bottom:24px}.section-side-note{text-align:left;max-width:none}.about-grid{grid-template-columns:1fr}.about-highlights{grid-template-columns:1fr 1fr}.skills-grid{grid-template-columns:1fr 1fr}.project-card{grid-template-columns:1fr}.project-art{min-height:270px}.project-info{padding:23px}.timeline-card{padding:18px}.education-grid{grid-template-columns:1fr}.education-card:first-child{grid-column:auto}.education-card{min-height:120px}.contact-panel{grid-template-columns:1fr;padding:27px}.footer-inner{align-items:flex-start;flex-direction:column;gap:9px}}
 @media(max-width:460px){.about-highlights{grid-template-columns:1fr}.skills-grid{grid-template-columns:1fr}.hero h1{font-size:58px}.hero-visual{min-height:300px}.float-card{padding:8px 10px}.float-card-top{right:-3px}.float-card-bottom{left:-3px}.project-art{min-height:235px}.project-info h3{font-size:21px}.research-metrics{grid-template-columns:1fr 1fr 1fr}.contact-panel{padding:22px}.hero-actions .btn{width:100%}.hero-meta{gap:7px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* Additional academic project artwork */
+.hospital-art{background:radial-gradient(ellipse at 50% 50%,rgba(59,130,246,.2),transparent 48%),linear-gradient(145deg,#101d39,#0a1020)}
+.hospital-visual{position:relative;width:210px;height:210px;display:grid;place-items:center}
+.hospital-building{width:125px;height:145px;position:relative;display:grid;grid-template-columns:repeat(2,1fr);gap:9px;padding:28px 19px 25px;border:1px solid rgba(147,197,253,.55);border-bottom:5px solid #60a5fa;border-radius:9px 9px 2px 2px;background:linear-gradient(145deg,rgba(30,64,115,.96),rgba(10,26,51,.96));box-shadow:0 20px 55px rgba(0,0,0,.35)}
+.hospital-building i{display:block;width:16px;height:17px;margin:auto;background:rgba(125,211,252,.72);border-radius:3px;box-shadow:0 0 10px rgba(56,189,248,.25)}
+.hospital-building b{position:absolute;bottom:7px;left:0;right:0;text-align:center;font:7px var(--mono);letter-spacing:.13em;color:#bfdbfe}
+.hospital-cross{position:absolute;z-index:2;top:0;width:48px;height:48px;display:grid;place-items:center;border-radius:13px;background:#2563eb;color:#fff;font:700 34px var(--font);box-shadow:0 0 25px rgba(37,99,235,.3)}
+.weather-art{background:radial-gradient(ellipse at 45% 40%,rgba(56,189,248,.17),transparent 50%),linear-gradient(145deg,#0a2035,#0b1021)}
+.weather-visual{position:relative;width:230px;height:220px}
+.weather-sun{position:absolute;top:25px;right:36px;width:58px;height:58px;border-radius:50%;background:linear-gradient(145deg,#fde68a,#f59e0b);box-shadow:0 0 34px rgba(245,158,11,.3)}
+.weather-cloud{position:absolute;left:24px;top:65px;width:155px;height:74px}
+.weather-cloud i{position:absolute;bottom:0;border-radius:50%;background:linear-gradient(135deg,#b8e5f7,#4388b4);box-shadow:inset -7px -8px 14px rgba(11,51,87,.23)}
+.weather-cloud i:nth-child(1){width:75px;height:59px;left:7px}
+.weather-cloud i:nth-child(2){width:89px;height:78px;left:51px}
+.weather-cloud i:nth-child(3){width:68px;height:54px;right:0}
+.weather-rain{position:absolute;top:145px;left:61px;display:flex;gap:26px}
+.weather-rain i{width:4px;height:17px;border-radius:5px;background:#38bdf8;transform:rotate(17deg);opacity:.9}
+.weather-chart{position:absolute;bottom:0;left:8px;right:8px;height:47px;display:flex;align-items:end;gap:6px;opacity:.35}
+.weather-chart i{flex:1;background:linear-gradient(#38bdf8,rgba(56,189,248,.08));border-radius:4px 4px 0 0}
+.weather-chart i:nth-child(1){height:35%}.weather-chart i:nth-child(2){height:60%}.weather-chart i:nth-child(3){height:42%}.weather-chart i:nth-child(4){height:90%}.weather-chart i:nth-child(5){height:68%}.weather-chart i:nth-child(6){height:100%}.weather-chart i:nth-child(7){height:78%}
+.project-note{font-size:9px!important;color:var(--muted-2)!important;margin-top:14px!important;border-left:2px solid var(--cyan);padding-left:10px}
+.certifications-section{background:radial-gradient(ellipse at 90% 10%,rgba(139,92,246,.055),transparent 35%)}
+.certification-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}
+.cert-card{padding:18px 16px;border:1px solid var(--line);border-radius:14px;background:var(--panel);min-height:155px;transition:transform .25s,border-color .25s}
+.cert-card:hover{transform:translateY(-4px);border-color:var(--line-accent)}
+.cert-issuer{font:8px var(--mono);letter-spacing:.12em;color:var(--cyan)}
+.cert-card h3{font-size:13px;line-height:1.35;margin:12px 0 6px}
+.cert-card p{font-size:10px;line-height:1.65;color:var(--muted);margin:0 0 13px}
+.cert-date{display:block;font:7px var(--mono);line-height:1.6;color:var(--muted-2);letter-spacing:.045em}
+.cert-note{border-color:rgba(16,185,129,.25);background:linear-gradient(145deg,rgba(16,185,129,.05),var(--panel))}
+@media(max-width:980px){.certification-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.certification-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:460px){.certification-grid{grid-template-columns:1fr}}
