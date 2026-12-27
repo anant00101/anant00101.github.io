@@ -69,7 +69,7 @@ button{font:inherit}
 .hero h1{font-size:clamp(62px,8vw,102px);line-height:.91;letter-spacing:-.085em;margin:5px 0 22px;font-weight:850}
 .gradient-text{background:var(--gradient);color:transparent;-webkit-background-clip:text;background-clip:text}
 .role-line{font-size:19px;font-weight:650;min-height:34px}
-.role-static{color:var(--muted)}
+.role-static{color:var(--muted)}#role-rotator{display:inline-block;transition:opacity .22s,transform .22s}#role-rotator.role-fade{opacity:0;transform:translateY(4px)}
 #role-rotator{color:var(--cyan)}
 .typing-cursor{color:var(--cyan);animation:blink .8s steps(2,start) infinite}
 @keyframes blink{to{visibility:hidden}}
