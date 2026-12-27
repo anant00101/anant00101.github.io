@@ -1,16 +1,23 @@
 # Portfolio maintenance notes
 
-## Included
-- Full name: Anant Rajvanshi
-- GitHub: https://github.com/anant00101
-- LinkedIn: https://www.linkedin.com/in/anantraj6/
-- Email: anantrajvanshi6@gmail.com
-- Profile photo: `assets/anant-profile.webp`
-- One featured project: Internship Portal / InternHub
-- Experience: CloudifyOps and CodSoft
+The live portfolio is published from the repository root:
 
-## Add projects later
-In `index.html`, find the section with `id="projects"`. Duplicate the existing project card and update its title, description, highlights, technology chips and repository URL.
+https://anant00101.github.io/
 
-## Résumé
-The résumé PDF is not included because the uploaded version contains a personal mobile number. The current button opens an email request instead. Add a public PDF only after preparing a version with the contact details you are comfortable sharing publicly.
+## Main files
+
+- `index.html` — page content and section structure.
+- `style.css` — responsive layout, colour themes, cards and animations.
+- `script.js` — navigation, theme toggle, section reveals, role rotation and skill/project filters.
+
+## Updating your details
+
+Before adding an internship, certification, project metric or technology, verify it against the relevant résumé, certificate, project code or report. Keep project technologies consistent with the repository being linked.
+
+The public site currently features:
+- Internship Portal / InternHub — full-stack web application.
+- CropSense — explainable deep-learning research project.
+
+## Privacy
+
+The portfolio displays a professional email and profile links. A personal phone number and résumé PDF are intentionally not exposed in this public version. The résumé button opens an email request instead.
