@@ -1,32 +1,39 @@
 # Anant Rajvanshi — Personal Portfolio
 
-Professional portfolio website for Anant Rajvanshi, built with plain HTML, CSS and JavaScript and prepared for GitHub Pages.
+Live portfolio: **https://anant00101.github.io/**
 
-## Publish with GitHub Pages
+A responsive, accessible portfolio built with HTML, CSS and vanilla JavaScript. It presents Anant's education, technical skills, internship experience, selected software work and CropSense research.
 
-1. Create a repository named `anant00101.github.io` under the GitHub account `anant00101`.
-2. Upload the contents of this folder to the repository root (keep `index.html`, `assets/`, and `.nojekyll` at the root level).
-3. In **Settings → Pages**, select **Deploy from a branch**, choose `main` and `/(root)`, then save.
-4. GitHub Pages will publish the site at `https://anant00101.github.io/`.
+## Sections
 
-## Current sections
-
-- Home / introduction
-- About
-- Technical skills
-- Featured project: Internship Portal (InternHub)
-- Experience: CloudifyOps and CodSoft
+- Hero and professional introduction
+- About and technical focus
+- Filterable skills
+- Selected projects: Internship Portal / InternHub and CropSense
+- Internship experience: CloudifyOps and CodSoft
 - Education
-- Certifications and contact
+- Contact and professional links
 
-## Internship Portal technology stack
+## Verified project information
 
-The public Internship Portal repository README documents the project as HTML5, CSS3, Bootstrap 5 and JavaScript on the frontend, with Node.js, Express.js, MongoDB Atlas, Mongoose and JWT authentication on the backend. See [the repository](https://github.com/anant00101/Internship-portal).
+### Internship Portal — InternHub
 
-## Update the site
+The public repository contains a frontend built with HTML, CSS, JavaScript and Bootstrap 5, plus a Node.js / Express backend using MongoDB, Mongoose and JWT authentication.
 
-Edit `index.html` and push the changes to the `main` branch. Add profile or project images under `assets/` and reference them with relative paths.
+Source: https://github.com/anant00101/Internship-portal
 
-## Résumé privacy
+### CropSense
 
-The résumé PDF is intentionally not included in this initial public package because the uploaded version contains a personal mobile number. The homepage offers a résumé request link by email instead. Add a public résumé copy only after deciding which contact details you want visible online.
+The research description reflects the CropSense project report: PlantSeg V7, ResNet-50 / FPN, multi-class disease recognition, binary lesion segmentation and Grad-CAM localisation analysis. The report distinguishes frame-normalised lesion coverage from biological disease severity and does not describe a deployed farmer-facing application.
+
+## Run locally
+
+Open `index.html` in a browser, or use VS Code Live Server.
+
+## Publish
+
+GitHub Pages is configured to publish the `main` branch from the repository root. Push changes to `main` to update the live website.
+
+## Privacy
+
+The public portfolio uses email and professional profile links. A phone number and résumé PDF are not published in this version.
